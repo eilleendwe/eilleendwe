@@ -5,9 +5,10 @@ Informatics Engineering student | Aspiring Software Engineer & Data Analyst | Pa
 </p>
 
 ### 👩‍💻 About Me
-- 5th-semester Informatics Engineering student with a strong interest in **data analysis** and **software engineering**.
-- Focused on **web development** (Laravel & React) and **basic data analysis** using SQL & Python.
-- Enthusiastic about learning new technologies and building solutions that make a real impact.
+- Informatics Engineering student with interests in **software engineering**, **mobile application development**, and **data analytics**.
+- Currently gaining hands-on experience through an internship using **Java**, **Spring Framework**, **Kendo UI**, **jQuery**, and **Oracle Database**.
+- Passionate about building scalable applications and transforming data into meaningful insights.
+- Always eager to learn new technologies and solve real-world problems through software.
 
 ### 🛠️ Languages & Tool
 
@@ -26,11 +27,13 @@ Informatics Engineering student | Aspiring Software Engineer & Data Analyst | Pa
 </p>
 
 ### 📚 Currently Learning
-- TypeScript + React (component patterns, hooks)
-- Laravel ecosystem (REST API, authentication)
-- SQL for analytics & basic Python for data processing
+- Enterprise application development with Java & Spring
+- Database design, optimization, and SQL querying
+- Software architecture and clean code practices
+- Mobile application development with Flutter
+- Data analysis and visualization using Python & SQL
 
 ---
 
 ### ✨ A Little More About Me
-I'm a passionate learner who enjoys turning ideas into functional applications. With a foundation in **web development** and growing skills in **data analytics**, I aim to bridge the gap between software engineering and data-driven decision-making. I believe in writing clean, maintainable code and continuously exploring emerging technologies to stay ahead in the tech landscape.
+I'm passionate about building software that solves real-world problems. My experience ranges from developing enterprise applications during my internship to exploring mobile app development and data analytics. I enjoy understanding how systems work behind the scenes, designing maintainable solutions, and leveraging data to support better decision-making. As a lifelong learner, I continuously seek opportunities to expand my technical skills and create meaningful impact through technology.
